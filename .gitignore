@@ -58,6 +58,7 @@ crashlytics-build.properties
 **/assets/addressableassetsdata/*/*.bin*
 **/Assets/StreamingAssets/aa.meta
 **/assets/streamingassets/*/aa/*
+Assets/BOKI/LowPolyNature/Terrain/data/
 .DS_Store*
 Thumbs.db
 Desktop.ini
